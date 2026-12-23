@@ -1,0 +1,2 @@
+& "$env:USERPROFILE\AEGIS_CV\.venv\Scripts\Activate.ps1"
+python .\aegis_cv_verification.py
